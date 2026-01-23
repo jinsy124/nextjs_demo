@@ -252,7 +252,7 @@
   }
 
   #book-event {
-    @apply flex flex-col gap-6;
+    @apply flex flex-col gap-15;
 
     form {
       @apply flex flex-col gap-6;
@@ -261,7 +261,7 @@
         @apply flex flex-col gap-2;
 
         input {
-          @apply bg-dark-200 rounded-[6px] px-5 py-2.5;
+          @apply bg-dark-200 rounded-[6px] px-5 py-2.5 text-2xl font-serif;
         }
       }
 
